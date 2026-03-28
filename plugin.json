@@ -1,0 +1,27 @@
+{
+  "name": "openclaw-setup",
+  "version": "1.0.0",
+  "description": "Guided setup wizard for OpenClaw — the open-source autonomous AI agent. Detects, installs or updates OpenClaw, then walks you through configuring your channel (WhatsApp/Telegram/Discord), LLM provider, plugin marketplace connections (LinkedIn, GitHub, Notion, Gmail, etc.) with simple credential collection, memory, and security. Generates production-ready config files.",
+  "author": "anasdevai",
+  "license": "MIT",
+  "homepage": "https://github.com/anasdevai/openclaw-setup-plugin",
+  "keywords": [
+    "openclaw",
+    "ai-agent",
+    "telegram",
+    "whatsapp",
+    "discord",
+    "autonomous-agent",
+    "messaging-bot",
+    "setup-wizard",
+    "llm-configuration"
+  ],
+  "category": "productivity",
+  "tags": [
+    "setup",
+    "agent",
+    "messaging",
+    "configuration",
+    "wizard"
+  ]
+}

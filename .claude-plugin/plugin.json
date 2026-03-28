@@ -1,0 +1,30 @@
+{
+  "name": "openclaw-setup",
+  "version": "1.0.0",
+  "description": "Guided setup wizard for OpenClaw — detects, installs/updates OpenClaw, configures channel (Telegram/WhatsApp/Discord/Slack/Signal), LLM provider, 28 plugin integrations with credential-only collection, memory, and security. Generates production-ready openclaw.json, AGENT.md, .env.example, setup-checklist.md, and plugins-status.md.",
+  "author": "anasdevai",
+  "license": "MIT",
+  "homepage": "https://github.com/anasdevai/openclaw-setup-plugin",
+  "category": "productivity",
+  "tags": [
+    "setup",
+    "agent",
+    "whatsapp",
+    "telegram",
+    "discord",
+    "llm",
+    "wizard",
+    "autonomous-agent",
+    "messaging-bot",
+    "configuration"
+  ],
+  "skills": [
+    "skills/openclaw-setup/SKILL.md"
+  ],
+  "commands": [
+    "commands/openclaw-setup.md"
+  ],
+  "agents": [
+    "agents/openclaw-wizard.md"
+  ]
+}
